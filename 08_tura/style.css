@@ -1,0 +1,68 @@
+.racs {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+}
+
+.ut {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.tav {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+
+.lista {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+}
+
+.ido {
+    grid-column: span 1;
+    grid-row: span 1; 
+}
+
+.pont {
+    grid-column: span 2;
+    grid-row: span 1;
+}
+
+.jegy {
+    grid-column: span 2;
+    grid-row: span 1;
+}
+
+@media (max-width: 900px) {
+    .racs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ut {
+        grid-row: auto;
+    }
+
+    .lista {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    .pont {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .racs {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
+    .jegy {
+        grid-column: auto;
+    }
+
+    .ut {
+        grid-column: auto;
+    }
+}
